@@ -29,3 +29,10 @@
 function greet(name) {
   return "Hello, ".concat(name, "!");
 }
+<<<<<<< Updated upstream
+=======
+
+console.log("saharr");
+console.log("dshhd");
+
+>>>>>>> Stashed changes
